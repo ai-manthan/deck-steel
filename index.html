@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>GenAI for Steel Industry</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Nunito:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation -->
+        <nav class="slide-nav">
+            <div class="nav-controls">
+                <button class="nav-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <span class="slide-counter">1 / 11</span>
+                <button class="nav-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <!-- Mobile Table of Contents -->
+        <div class="mobile-toc" id="mobileToc">
+            <h3>Contents</h3>
+            <ul>
+                <li><a href="#slide-1" data-slide="0">Welcome</a></li>
+                <li><a href="#slide-2" data-slide="1">Executive Summary</a></li>
+                <li><a href="#slide-3" data-slide="2">Steel Value Flywheel</a></li>
+                <li><a href="#slide-4" data-slide="3">Guardian: Safety Co‑pilot</a></li>
+                <li><a href="#slide-5" data-slide="4">Legacy: Knowledge Co‑pilot</a></li>
+                <li><a href="#slide-6" data-slide="5">Metallurgist: Process & Sales</a></li>
+                <li><a href="#slide-7" data-slide="6">Sentinel: Supply Chain</a></li>
+                <li><a href="#slide-8" data-slide="7">Net‑Zero Navigator</a></li>
+                <li><a href="#slide-9" data-slide="8">Steel Capabilities</a></li>
+                <li><a href="#slide-11" data-slide="9">Impact Metrics</a></li>
+                <li><a href="#slide-12" data-slide="10">Technology Stack</a></li>
+            </ul>
+        </div>
+
+        <!-- Slide 1: Title Slide -->
+        <section class="slide active" id="slide-1" data-slide-title="Welcome">
+            <div class="slide-content title-slide">
+                <!-- <div class="logo-container">
+                    <div class="logo">
+                        <img src="logo.avif" alt="neurogent.ai Logo" class="logo-image">
+                        <span>neurogent.ai</span>
+                    </div>
+                </div> -->
+                <h1 class="main-title">GenAI for Steel Industry</h1>
+                <h2 class="subtitle">Safety. Uptime. Yield. Supply Chain. Decarbonization — 10x ROI</h2>
+                <div class="title-decoration">
+                    <div class="decorative-line"></div>
+                    <div class="ai-icons">
+                        <i class="fas fa-robot"></i>
+                        <i class="fas fa-cogs"></i>
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="decorative-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Executive Summary -->
+        <section class="slide" id="slide-2" data-slide-title="Executive Summary">
+            <div class="slide-content">
+                <h1 class="slide-title">GenAI Is Rewiring Steel — From Mines to Mills</h1>
+                <p class="slide-subtitle">Leaders deploy GenAI across safety, maintenance, process optimization, supply chain, and decarbonization — delivering measurable impact at scale.</p>
+
+                <div class="impact-table">
+                    <div class="table-row header">
+                        <div class="table-cell">Focus Area</div>
+                        <div class="table-cell">Outcome We Deliver</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Safety</div>
+                        <div class="table-cell highlight">Predict PSIFs; accelerate culture to "one safety"</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Maintenance</div>
+                        <div class="table-cell highlight">-15% unplanned downtime; faster MTTR</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Process & Sales</div>
+                        <div class="table-cell highlight">+20% defect reduction; minutes-to-proposal</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Supply Chain</div>
+                        <div class="table-cell highlight">Early disruption alerts; protected margins</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Decarbonization</div>
+                        <div class="table-cell highlight">Max risk‑adjusted IRR on net‑zero roadmap</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Interconnectivity Flywheel -->
+        <section class="slide" id="slide-3" data-slide-title="Interconnectivity Flywheel">
+            <div class="slide-content">
+                <h1 class="slide-title">Steel Value Flywheel: Data → Precision → Yield → Profit</h1>
+                <p class="slide-subtitle">Operational data fuels better decisions; optimized processes improve yield; resilient supply chains and energy efficiency compound margins.</p>
+
+                <div class="solution-pillars">
+                    <div class="pillar">
+                        <div class="pillar-icon"><i class="fas fa-hard-hat"></i></div>
+                        <h3>Safety insights guide operations</h3>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Maintenance accelerates uptime</h3>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon"><i class="fas fa-industry"></i></div>
+                        <h3>Process optimization lifts yield</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Guardian Safety Co-pilot -->
+        <section class="slide" id="slide-4" data-slide-title="Guardian: Safety Co-pilot">
+            <div class="slide-content">
+                <h1 class="slide-title">Guardian: Predictive Safety Co‑pilot</h1>
+                <p class="slide-subtitle">Move from reactive to proactive safety. Mine incident reports, near‑misses, and audits across languages to surface hidden precursors to PSIFs.</p>
+                <div class="case-study-layout">
+                    <div class="case-study-main">
+                        <div class="challenge">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Pain Today</h3>
+                            <p>Variability in safety performance; weak signals buried in thousands of reports; limited ability to anticipate high‑consequence events.</p>
+                        </div>
+                        <div class="solution">
+                            <h3><i class="fas fa-lightbulb"></i> What We Implement</h3>
+                            <p><strong>NLP over global safety corpus</strong> to detect recurring patterns, <strong>risk accumulation dashboards</strong>, and <strong>auto‑generated toolbox talks</strong> and checklists.</p>
+                        </div>
+                        <div class="features">
+                            <h3><i class="fas fa-cog"></i> Key Capabilities</h3>
+                            <ul>
+                                <li>PSIF precursor detection and site benchmarking</li>
+                                <li>Multilingual report synthesis with grounded citations</li>
+                                <li>One‑click mitigation scripts and checklist updates</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="case-study-impact">
+                        <h3><i class="fas fa-chart-line"></i> Impact</h3>
+                        <div class="impact-metrics">
+                            <div class="metric"><div class="metric-value">↓ PSIFs</div><div class="metric-label">Measured reduction in serious risks</div></div>
+                            <div class="metric"><div class="metric-value">+ Culture</div><div class="metric-label">Accelerate one safety culture</div></div>
+                            <div class="metric"><div class="metric-value">Auto</div><div class="metric-label">Instant toolbox talks & comms</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Legacy Knowledge & Maintenance -->
+        <section class="slide" id="slide-5" data-slide-title="Legacy: Knowledge Co-pilot">
+            <div class="slide-content">
+                <h1 class="slide-title">Legacy: Knowledge & Maintenance Co‑pilot</h1>
+                <p class="slide-subtitle">Capture decades of tacit expertise and fuse with manuals, work orders, and sensor data to cut diagnostic time and downtime.</p>
+                <div class="case-study-layout">
+                    <div class="case-study-main">
+                        <div class="challenge">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Pain Today</h3>
+                            <p>Retiring experts; scattered documentation; long diagnosis cycles that translate to lost production.</p>
+                        </div>
+                        <div class="solution">
+                            <h3><i class="fas fa-lightbulb"></i> What We Implement</h3>
+                            <p><strong>Conversational co‑pilot</strong> trained on manuals and work orders, <strong>expert interviews indexing</strong>, and <strong>real‑time SOP guidance</strong> on mobile.</p>
+                        </div>
+                        <div class="features">
+                            <h3><i class="fas fa-cog"></i> Key Capabilities</h3>
+                            <ul>
+                                <li>Most‑likely cause ranking with confidence</li>
+                                <li>Linked references to exact diagrams and logs</li>
+                                <li>Step‑by‑step diagnostic SOPs</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="case-study-impact">
+                        <h3><i class="fas fa-chart-line"></i> Impact</h3>
+                        <div class="impact-metrics">
+                            <div class="metric"><div class="metric-value">-15%</div><div class="metric-label">Unplanned downtime</div></div>
+                            <div class="metric"><div class="metric-value">↓ MTTR</div><div class="metric-label">Faster diagnostics & repair</div></div>
+                            <div class="metric"><div class="metric-value">+ ROI</div><div class="metric-label">Better training effectiveness</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Metallurgist Process & Sales -->
+        <section class="slide" id="slide-6" data-slide-title="Metallurgist: Process & Sales">
+            <div class="slide-content text-center">
+                <h1 class="slide-title">Metallurgist: Process & Sales Innovation Agent</h1>
+                <p class="slide-subtitle large">System‑level optimization via a digital twin; instant technical proposals for complex customer specs.</p>
+                <div class="capabilities-grid">
+                    <div class="capability-section">
+                        <h3><i class="fas fa-project-diagram"></i> Process Optimization</h3>
+                        <ul>
+                            <li>Predictive quality alerts for scrap chemistry</li>
+                            <li>Furnace and slag chemistry recommendations</li>
+                        </ul>
+                    </div>
+                    <div class="capability-section">
+                        <h3><i class="fas fa-balance-scale"></i> Yield & Energy</h3>
+                        <ul>
+                            <li>+5–10% energy efficiency per furnace</li>
+                            <li>-20% defects; higher prime yield</li>
+                        </ul>
+                    </div>
+                    <div class="capability-section">
+                        <h3><i class="fas fa-file-alt"></i> Sales Assist</h3>
+                        <ul>
+                            <li>Map specs to S-in Motion® catalog instantly</li>
+                            <li>One‑page data sheets in minutes</li>
+                        </ul>
+                    </div>
+                    <div class="capability-section">
+                        <h3><i class="fas fa-database"></i> Data Feedback Loop</h3>
+                        <ul>
+                            <li>Closed‑loop learning from production outcomes</li>
+                            <li>Grounded, auditable responses</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Sentinel Supply Chain -->
+        <section class="slide" id="slide-7" data-slide-title="Sentinel: Supply Chain Intelligence">
+            <div class="slide-content">
+                <h1 class="slide-title">Sentinel: Supply Chain Intelligence Platform</h1>
+                <div class="case-study-layout">
+                    <div class="case-study-main">
+                        <div class="challenge">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Pain Today</h3>
+                            <p>Volatile raw materials; global disruptions; slow manual analysis across logistics, ports, and geopolitics.</p>
+                        </div>
+                        <div class="solution">
+                            <h3><i class="fas fa-lightbulb"></i> What We Implement</h3>
+                            <p><strong>Multilingual signal ingestion</strong> (news, AIS, satellite, reports), <strong>early‑warning analytics</strong>, and <strong>mitigation playbooks</strong> with costed options.</p>
+                        </div>
+                        <div class="features">
+                            <h3><i class="fas fa-cog"></i> Key Capabilities</h3>
+                            <ul>
+                                <li>Commodity risk forecasting and route impacts</li>
+                                <li>Plant‑level schedule impact analysis</li>
+                                <li>Auto‑generated mitigation recommendations</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="case-study-impact">
+                        <h3><i class="fas fa-bullseye"></i> Impact</h3>
+                        <div class="impact-metrics">
+                            <div class="metric"><div class="metric-value">↓ Landed Cost</div><div class="metric-label">Better timing & hedging</div></div>
+                            <div class="metric"><div class="metric-value">+ Resilience</div><div class="metric-label">Fewer delays via early action</div></div>
+                            <div class="metric"><div class="metric-value">↓ WC</div><div class="metric-label">Lean inventory with accuracy</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Net-Zero Navigator -->
+        <section class="slide" id="slide-8" data-slide-title="Net-Zero Navigator">
+            <div class="slide-content">
+                <h1 class="slide-title">Net‑Zero Navigator: Decarbonization Optimizer</h1>
+                <div class="case-study-layout">
+                    <div class="case-study-main">
+                        <div class="challenge">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Pain Today</h3>
+                            <p>Multi‑billion capex decisions under policy, carbon, and energy price uncertainty; risk of stranded assets.</p>
+                        </div>
+                        <div class="solution">
+                            <h3><i class="fas fa-lightbulb"></i> What We Implement</h3>
+                            <p><strong>Strategic digital twin</strong> of decarbonization roadmap, <strong>thousands of scenario simulations</strong>, and <strong>risk‑adjusted pathway selection</strong>.</p>
+                        </div>
+                        <div class="features">
+                            <h3><i class="fas fa-cog"></i> Key Capabilities</h3>
+                            <ul>
+                                <li>Capex portfolio IRR sensitivity</li>
+                                <li>Policy and subsidy modeling</li>
+                                <li>Asset‑level CO2e and EBITDA trajectories</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="case-study-impact">
+                        <h3><i class="fas fa-shield-alt"></i> Impact</h3>
+                        <div class="impact-metrics">
+                            <div class="metric"><div class="metric-value">↑ IRR</div><div class="metric-label">Max risk‑adjusted returns</div></div>
+                            <div class="metric"><div class="metric-value">+ Agility</div><div class="metric-label">Rapid plan re‑optimization</div></div>
+                            <div class="metric"><div class="metric-value">Credible</div><div class="metric-label">Investor‑ready narratives</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Steel Capabilities -->
+        <section class="slide" id="slide-9" data-slide-title="Steel Capabilities">
+            <div class="slide-content">
+                <h1 class="slide-title">What We Build for Steel</h1>
+                <div class="capabilities-grid">
+                    <div class="capability-section">
+                        <h3><i class="fas fa-brain"></i> GenAI & RAG for Operations</h3>
+                        <ul>
+                            <li>Grounded co‑pilots for safety and maintenance</li>
+                            <li>Knowledge synthesis across manuals, logs, sensors</li>
+                            <li>Audit‑ready citations and redaction</li>
+                        </ul>
+                    </div>
+                    <div class="capability-section">
+                        <h3><i class="fas fa-cogs"></i> Workflow Automation</h3>
+                        <ul>
+                            <li>IDP for incident and maintenance records</li>
+                            <li>RPA/Browser automation for legacy plant systems</li>
+                            <li>Real‑time dashboards and SLAs</li>
+                        </ul>
+                    </div>
+                    <div class="capability-section">
+                        <h3><i class="fas fa-microphone"></i> Conversational AI</h3>
+                        <ul>
+                            <li>Voice/chat for field diagnostics and SOPs</li>
+                            <li>Operator assist with next‑best‑action</li>
+                            <li>CMMS and historian integration</li>
+                        </ul>
+                    </div>
+                    <div class="capability-section">
+                        <h3><i class="fas fa-industry"></i> Process & Supply Chain</h3>
+                        <ul>
+                            <li>Digital twins and predictive quality</li>
+                            <li>Supply disruption forecasting & playbooks</li>
+                            <li>Scenario planning for decarbonization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Slide 11: Proven Impact for Insurers -->
+        <section class="slide" id="slide-11" data-slide-title="Impact Metrics">
+            <div class="slide-content">
+                <h1 class="slide-title">We Deliver Tangible Outcomes for Steel</h1>
+                <p class="slide-subtitle">Safety, uptime, yield, resilience, and decarbonization — measurable in 90 days.</p>
+                
+                <div class="impact-table">
+                    <div class="table-row header">
+                        <div class="table-cell">Metric</div>
+                        <div class="table-cell">Improvement</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Serious Incident Risk (PSIFs)</div>
+                        <div class="table-cell highlight">↓ measurable vs. baseline</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Unplanned Downtime</div>
+                        <div class="table-cell highlight">-10% to -20%</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Defect Rates</div>
+                        <div class="table-cell highlight">-15% to -25%</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Energy per Tonne</div>
+                        <div class="table-cell highlight">-5% to -10%</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Supply Disruption Losses</div>
+                        <div class="table-cell highlight">-15% to -30%</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell">Time to Value</div>
+                        <div class="table-cell highlight">30–90 days</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Technology Stack -->
+        <section class="slide" id="slide-12" data-slide-title="Technology Stack">
+            <div class="slide-content">
+                <h1 class="slide-title">Cutting-Edge AI Technology Stack</h1>
+                <p class="slide-subtitle">Enterprise‑grade, secure, and production‑ready — deployable on your cloud and network.</p>
+                
+                <div class="tech-stack">
+                    <div class="tech-table-row">
+                        <div class="tech-category-label">
+                            <i class="fas fa-brain"></i>
+                            <span>GenAI</span>
+                        </div>
+                        <div class="tech-items-row">
+                            <div class="tech-item">
+                                <i class="fas fa-link"></i>
+                                <span>LangChain</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-project-diagram"></i>
+                                <span>LangGraph</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-search"></i>
+                                <span>RAG</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Pinecone</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Weaviate</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Qdrant</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-vector-square"></i>
+                                <span>Embeddings</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-tune"></i>
+                                <span>LoRA</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>LangSmith</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-table-row">
+                        <div class="tech-category-label">
+                            <i class="fas fa-robot"></i>
+                            <span>LLMs & Voice</span>
+                        </div>
+                        <div class="tech-items-row">
+                            <div class="tech-item">
+                                <i class="fas fa-brain"></i>
+                                <span>OpenAI</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-robot"></i>
+                                <span>Anthropic</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-google"></i>
+                                <span>Gemini</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-times"></i>
+                                <span>Grok</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-dragon"></i>
+                                <span>Llama</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-microphone"></i>
+                                <span>LiveKit</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-volume-up"></i>
+                                <span>ElevenLabs</span>
+                            </div>
+
+                            <div class="tech-item">
+                                <i class="fas fa-microphone-alt"></i>
+                                <span>Whisper</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-brain"></i>
+                                <span>SpeechBrain</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-broadcast-tower"></i>
+                                <span>WebRTC</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Langfuse</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-table-row">
+                        <div class="tech-category-label">
+                            <i class="fas fa-cloud"></i>
+                            <span>Deployment</span>
+                        </div>
+                        <div class="tech-items-row">
+                            <div class="tech-item">
+                                <i class="fab fa-aws"></i>
+                                <span>AWS</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-google"></i>
+                                <span>GCP</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-microsoft"></i>
+                                <span>Azure</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-docker"></i>
+                                <span>Docker</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-ship"></i>
+                                <span>Kubernetes</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub Actions</span>
+                            </div>
+
+                            <div class="tech-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Prometheus</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-chart-area"></i>
+                                <span>Grafana</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Vault</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-balance-scale"></i>
+                                <span>Nginx</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-table-row">
+                        <div class="tech-category-label">
+                            <i class="fas fa-database"></i>
+                            <span>Database</span>
+                        </div>
+                        <div class="tech-items-row">
+                            <div class="tech-item">
+                                <i class="fas fa-database"></i>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>ChromaDB</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-memory"></i>
+                                <span>Redis</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Pinecone</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Weaviate</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-leaf"></i>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-search"></i>
+                                <span>Elasticsearch</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-memory"></i>
+                                <span>Memcached</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-rabbit"></i>
+                                <span>RabbitMQ</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-stream"></i>
+                                <span>Kafka</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+        </section>
+
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
